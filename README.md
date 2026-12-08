@@ -31,6 +31,8 @@ for a report keyed by `path`, `ok`, `lines` and `issues`.
 
 - A file without any `#` heading is reported clean; only sections are inspected.
 - Setext headings are not parsed, so write `## Section`, not an underline.
+- Duplicate detection trims padding and ignores case, so `## Rules` and
+  `## rules` collide.
 - `--allow-duplicate-headings` silences `PL002` for prompt sets that repeat
   `## Rules` on purpose.
 - Token counts are word estimates, not tokenizer output, so keep headroom.
